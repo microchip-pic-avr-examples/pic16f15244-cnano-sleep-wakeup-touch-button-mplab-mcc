@@ -1,0 +1,56 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu.[IDE_NAME_HERE].project.pic16f15244-cnano-sleep-wakeup-touch-button-mplab-mcc",
+        "version": "",
+        "displayName": "",
+        "projectName": "pic16f15244-cnano-sleep-wakeup-touch-button-mplab-mcc",
+        "shortDescription": "",
+        "ide": {
+            "name": "MPLAB X",
+            "semverRange": ""
+        },
+        "compiler": [
+            {
+                "name": "XC8",
+                "semverRange": ""
+            }
+        ],
+        "dfp": {
+            "name": "",
+            "semverRange": ""
+        },
+        "configurator": {
+            "name": "",
+            "semverRange": ""
+        },
+        "device": {
+            "metaDataVersion": "1.0.0",
+            "category": "com.microchip.portal.contentRef",
+            "content": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.device",
+                "name": "",
+                "versionRange": "*"
+            }
+        },
+        "author": "",
+        "peripherals": [
+        ],
+        "keywords": [
+        ],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}
