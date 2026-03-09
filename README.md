@@ -69,8 +69,13 @@ The client firmware uses Timer1 for scanning the touch button, periodic Reset, a
 The PIC16F15244 Curiosity Nano Evaluation kit along with the PIC18F47Q10 Curiosity Nano Evaluation kit, QT7 Xplained Pro Extension kit, Curiosity Touch Adapter board, and Curiosity Nano Base for Click boards is used to set up client and host devices. The following figure shows the hardware set up of the application and interconnections between the host and client boards. Refer to the hardware connection details table for more information.
 
 <p align="left">
-  <img width=600 height=auto src="images/setup.png">
-  <br>Figure 2: Hardware Setup <br>
+  <img width=600 height=auto src="images/setup_host.png">
+  <br>Figure 2: Hardware Setup (Host)<br>
+</p>
+
+<p align="left">
+  <img width=600 height=auto src="images/setup_client.png">
+  <br>Figure 3: Hardware Setup (Client)<br>
 </p>
 
 ## Hardware Connections
