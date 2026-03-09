@@ -7,7 +7,7 @@
         "version": "2.0.0",
         "displayName": "Sleep Wake Up Touch Button Implementation using PIC16F15244 Microcontroller",
         "projectName": "pic16f15244-cnano-sleep-wakeup-touch-button-mplab-mcc",
-        "shortDescription": "This example demonstrates a touch button implementation to wake-up host MCU from sleep and communicate over UART interface of the PIC microcontroller. Compatible PIC16F152xx family of MCUs are: PIC16F15214, PIC16F15245/54.",
+        "shortDescription": "This example demonstrates a touch button implementation to wake-up host MCU from sleep and communicate over UART interface of the PIC microcontroller. Compatible PIC16F152xx family of MCUs are: PIC16F15214/54/74, PIC16F15225/45/55/75 and PIC16F15256/76.",
         "ide": {
             "name": "MPLAB X",
             "semverRange": ">=6.30.0"
@@ -62,7 +62,8 @@
         "keywords": [            
 			"Touch",
 			"MCC",
-			"MCC Melody"
+			"MCC Melody",
+			"Sleep"
         ],
         "additionalData": {
             "longDescription": {
